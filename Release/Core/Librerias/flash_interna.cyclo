@@ -1,0 +1,2 @@
+../Core/Librerias/flash_interna.c:13:19:Flash_Write	1
+../Core/Librerias/flash_interna.c:29:10:Flash_Read	1

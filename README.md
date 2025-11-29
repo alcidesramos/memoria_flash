@@ -1,0 +1,2 @@
+# memoria_flash
+GUARDAR DATOS MEMORIA FLAHS
